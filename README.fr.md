@@ -1,5 +1,11 @@
 # LinkedIn AI Commenter 💬
 
+[![License: AGPL-3.0](https://img.shields.io/badge/License-AGPL%203.0-blue.svg)](https://opensource.org/licenses/AGPL-3.0)
+[![TypeScript](https://img.shields.io/badge/TypeScript-5.9-blue)](https://www.typescriptlang.org/)
+[![React](https://img.shields.io/badge/React-18.2-61dafb)](https://reactjs.org/)
+[![Tests](https://img.shields.io/badge/tests-146%20passing-brightgreen)](./TESTING.md)
+[![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](./CONTRIBUTING.fr.md)
+
 Extension Chrome pour générer des commentaires LinkedIn pertinents et personnalisés avec Mistral AI.
 
 ## 🎯 Fonctionnalités
@@ -18,28 +24,38 @@ Extension Chrome pour générer des commentaires LinkedIn pertinents et personna
 linkedin-ai-commenter/
 ├── public/
 │   ├── manifest.json          # Config extension Manifest V3
-│   └── icons/                  # Icônes extension
+│   └── icons/                  # Icônes extension (16, 32, 48, 128px)
+├── _locales/                   # Traductions Chrome i18n
+│   ├── fr/messages.json       # Traductions françaises
+│   └── en/messages.json       # Traductions anglaises
 ├── src/
 │   ├── components/
-│   │   ├── Popup.tsx          # Interface principale popup
-│   │   └── ProfileForm.tsx    # Formulaire "Mon Style"
+│   │   ├── Popup.tsx          # Interface principale popup (4 onglets)
+│   │   ├── ProfileForm.tsx    # Formulaire "Mon Style" avec auto-save
+│   │   └── ErrorBoundary.tsx  # Gestion erreurs React
 │   ├── services/
 │   │   ├── mistral.ts         # Intégration API Mistral AI
-│   │   └── storage.ts         # Stockage Chrome
+│   │   └── storage.ts         # Wrapper Chrome storage
 │   ├── utils/
 │   │   ├── linkedin-extractor.ts  # Extraction DOM LinkedIn
-│   │   └── i18n.ts            # Système d'internationalisation
+│   │   └── errorHandler.ts   # Utilitaires gestion erreurs
 │   ├── types/
-│   │   └── index.ts           # Types TypeScript
+│   │   └── index.ts           # Interfaces & types TypeScript
 │   ├── styles/
 │   │   ├── content.css        # Styles injectés LinkedIn
-│   │   └── popup.css          # Styles popup
+│   │   └── popup.css          # Styles popup (Tailwind)
 │   ├── content.ts             # Content script (injecté dans LinkedIn)
-│   ├── background.ts          # Service worker
+│   ├── background.ts          # Service worker (gestion messages)
 │   └── popup.tsx              # Point d'entrée popup
+├── tests/                      # Tests unitaires (Vitest)
+│   ├── *.test.ts              # Fichiers de tests
+│   └── components/            # Tests composants
+├── e2e/                        # Tests end-to-end (Playwright)
+│   ├── build-validation.spec.ts
+│   └── functional.spec.ts
 ├── scripts/
-│   └── build-extension.js     # Script de build
-└── dist/                      # Output (extension compilée)
+│   └── build-extension.js     # Script post-build
+└── dist/                       # Extension compilée (gitignored)
 ```
 
 ## 🔄 Flux de données
@@ -243,7 +259,7 @@ Format de réponse (JSON strict) :
 - **[Politique de Confidentialité](PRIVACY.fr.md)** 🇫🇷 : Comment nous collectons, utilisons et protégeons vos données ([Version anglaise](PRIVACY.md))
 - **[Politique de Sécurité](SECURITY.fr.md)** 🇫🇷 : Comment signaler des vulnérabilités de sécurité ([Version anglaise](SECURITY.md))
 - **[Guide de Contribution](CONTRIBUTING.fr.md)** 🇫🇷 : Comment contribuer au projet ([Version anglaise](CONTRIBUTING.md))
-- **[Guide GitHub Setup](GITHUB_SETUP.fr.md)** 🇫🇷 : Comment configurer le projet sur GitHub ([Version anglaise](GITHUB_SETUP.md))
+- **[Guide des Tests](TESTING.md)** : Comment lancer et écrire des tests pour le projet
 
 **Versions anglaises** : [Documentation en anglais](README.md#-documentation)
 

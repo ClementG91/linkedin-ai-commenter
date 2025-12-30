@@ -1,5 +1,11 @@
 # LinkedIn AI Commenter 💬
 
+[![License: AGPL-3.0](https://img.shields.io/badge/License-AGPL%203.0-blue.svg)](https://opensource.org/licenses/AGPL-3.0)
+[![TypeScript](https://img.shields.io/badge/TypeScript-5.9-blue)](https://www.typescriptlang.org/)
+[![React](https://img.shields.io/badge/React-18.2-61dafb)](https://reactjs.org/)
+[![Tests](https://img.shields.io/badge/tests-146%20passing-brightgreen)](./TESTING.md)
+[![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](./CONTRIBUTING.md)
+
 Chrome extension to generate relevant and personalized LinkedIn comments using Mistral AI.
 
 ## 🎯 Features
@@ -18,28 +24,38 @@ Chrome extension to generate relevant and personalized LinkedIn comments using M
 linkedin-ai-commenter/
 ├── public/
 │   ├── manifest.json          # Extension Manifest V3 config
-│   └── icons/                  # Extension icons
+│   └── icons/                  # Extension icons (16, 32, 48, 128px)
+├── _locales/                   # Chrome i18n translations
+│   ├── fr/messages.json       # French translations
+│   └── en/messages.json       # English translations
 ├── src/
 │   ├── components/
-│   │   ├── Popup.tsx          # Main popup interface
-│   │   └── ProfileForm.tsx    # "My Style" form
+│   │   ├── Popup.tsx          # Main popup interface (4 tabs)
+│   │   ├── ProfileForm.tsx    # "My Style" form with auto-save
+│   │   └── ErrorBoundary.tsx  # React error boundary
 │   ├── services/
 │   │   ├── mistral.ts         # Mistral AI API integration
-│   │   └── storage.ts         # Chrome storage
+│   │   └── storage.ts         # Chrome storage wrapper
 │   ├── utils/
 │   │   ├── linkedin-extractor.ts  # LinkedIn DOM extraction
-│   │   └── i18n.ts            # Internationalization system
+│   │   └── errorHandler.ts   # Error handling utilities
 │   ├── types/
-│   │   └── index.ts           # TypeScript types
+│   │   └── index.ts           # TypeScript interfaces & types
 │   ├── styles/
 │   │   ├── content.css        # Injected LinkedIn styles
-│   │   └── popup.css          # Popup styles
+│   │   └── popup.css          # Popup styles (Tailwind)
 │   ├── content.ts             # Content script (injected in LinkedIn)
-│   ├── background.ts          # Service worker
+│   ├── background.ts          # Service worker (message handling)
 │   └── popup.tsx              # Popup entry point
+├── tests/                      # Unit tests (Vitest)
+│   ├── *.test.ts              # Test files
+│   └── components/            # Component tests
+├── e2e/                        # End-to-end tests (Playwright)
+│   ├── build-validation.spec.ts
+│   └── functional.spec.ts
 ├── scripts/
-│   └── build-extension.js     # Build script
-└── dist/                      # Output (compiled extension)
+│   └── build-extension.js     # Post-build script
+└── dist/                       # Compiled extension (gitignored)
 ```
 
 ## 🔄 Data Flow
@@ -243,7 +259,7 @@ Response format (strict JSON):
 - **[Privacy Policy](PRIVACY.md)**: How we collect, use, and protect your data ([Version française](PRIVACY.fr.md) 🇫🇷)
 - **[Security Policy](SECURITY.md)**: How to report security vulnerabilities ([Version française](SECURITY.fr.md) 🇫🇷)
 - **[Contributing Guide](CONTRIBUTING.md)**: How to contribute to the project ([Version française](CONTRIBUTING.fr.md) 🇫🇷)
-- **[GitHub Setup Guide](GITHUB_SETUP.md)**: How to set up the project on GitHub ([Version française](GITHUB_SETUP.fr.md) 🇫🇷)
+- **[Testing Guide](TESTING.md)**: How to run and write tests for the project
 
 **French versions** 🇫🇷 : [Documentation en français](README.fr.md#-documentation)
 
