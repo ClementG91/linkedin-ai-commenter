@@ -1,0 +1,51 @@
+GNU AFFERO GENERAL PUBLIC LICENSE
+Version 3, 19 November 2007
+
+Copyright (C) 2024 LinkedIn AI Commenter Contributors
+
+This program is free software: you can redistribute it and/or modify
+it under the terms of the GNU Affero General Public License as published by
+the Free Software Foundation, either version 3 of the License, or
+(at your option) any later version.
+
+This program is distributed in the hope that it will be useful,
+but WITHOUT ANY WARRANTY; without even the implied warranty of
+MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
+GNU Affero General Public License for more details.
+
+You should have received a copy of the GNU Affero General Public License
+along with this program.  If not, see <https://www.gnu.org/licenses/>.
+
+---
+
+ADDITIONAL TERMS - NON-COMMERCIAL USE RESTRICTION
+
+In addition to the terms of the GNU Affero General Public License:
+
+1. COMMERCIAL USE PROHIBITION
+   You may NOT use this software, or any derivative works based on this
+   software, for any commercial purpose, including but not limited to:
+   - Selling the software or any derivative works
+   - Using the software to provide paid services
+   - Incorporating the software into commercial products
+   - Monetizing the software in any way
+
+2. EXCEPTIONS
+   The following uses are permitted:
+   - Personal, non-commercial use
+   - Educational purposes
+   - Contributing to the open-source project
+   - Forking and modifying for personal use
+
+3. ENFORCEMENT
+   Violation of these terms may result in legal action. If you wish to use
+   this software for commercial purposes, please contact the project
+   maintainers to discuss licensing options.
+
+4. CONTRIBUTIONS
+   By contributing to this project, you agree that your contributions
+   will be licensed under the same terms (AGPL-3.0 with non-commercial
+   restrictions).
+
+For questions about commercial licensing, please open an issue on GitHub.
+

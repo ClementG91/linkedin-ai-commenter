@@ -1,0 +1,400 @@
+{
+  "extensionName": {
+    "message": "LinkedIn AI Commenter",
+    "description": "The extension name"
+  },
+  "extensionDescription": {
+    "message": "Generate relevant and personalized LinkedIn comments with AI",
+    "description": "Extension description"
+  },
+  "common_save": {
+    "message": "Save",
+    "description": "Save button"
+  },
+  "common_saving": {
+    "message": "Saving...",
+    "description": "Saving state"
+  },
+  "common_saved": {
+    "message": "Saved",
+    "description": "Saved state"
+  },
+  "common_cancel": {
+    "message": "Cancel",
+    "description": "Cancel button"
+  },
+  "common_close": {
+    "message": "Close",
+    "description": "Close button"
+  },
+  "common_copy": {
+    "message": "Copy",
+    "description": "Copy button"
+  },
+  "common_edit": {
+    "message": "Edit",
+    "description": "Edit button"
+  },
+  "common_retry": {
+    "message": "Retry",
+    "description": "Retry button"
+  },
+  "common_loading": {
+    "message": "Loading...",
+    "description": "Loading state"
+  },
+  "common_error": {
+    "message": "Error",
+    "description": "Generic error message"
+  },
+  "common_errorDescription": {
+    "message": "The application encountered an unexpected error.",
+    "description": "Generic error description"
+  },
+  "common_reload": {
+    "message": "Reload",
+    "description": "Reload button"
+  },
+  "profile_title": {
+    "message": "My Style",
+    "description": "Profile section title"
+  },
+  "profile_identity": {
+    "message": "Who I am",
+    "description": "Identity field label"
+  },
+  "profile_identityPlaceholder": {
+    "message": "Ex: Developer passionate about startups, I love sharing my learnings...",
+    "description": "Identity field placeholder"
+  },
+  "profile_job": {
+    "message": "My job / Positioning",
+    "description": "Job field label"
+  },
+  "profile_jobPlaceholder": {
+    "message": "Ex: Freelance CTO, Digital transformation consultant...",
+    "description": "Job field placeholder"
+  },
+  "profile_expertise": {
+    "message": "Expertise level",
+    "description": "Expertise level label"
+  },
+  "profile_expertiseBeginner": {
+    "message": "🌱 Beginner",
+    "description": "Beginner option"
+  },
+  "profile_expertiseIntermediate": {
+    "message": "🚀 Intermediate",
+    "description": "Intermediate option"
+  },
+  "profile_expertiseExpert": {
+    "message": "🎯 Expert",
+    "description": "Expert option"
+  },
+  "profile_goal": {
+    "message": "LinkedIn goal",
+    "description": "LinkedIn goal label"
+  },
+  "profile_goalVisibility": {
+    "message": "👀 Visibility",
+    "description": "Visibility option"
+  },
+  "profile_goalAuthority": {
+    "message": "🏆 Authority",
+    "description": "Authority option"
+  },
+  "profile_goalNetworking": {
+    "message": "🤝 Networking",
+    "description": "Networking option"
+  },
+  "profile_goalLeads": {
+    "message": "🎯 Leads",
+    "description": "Leads option"
+  },
+  "profile_tone": {
+    "message": "Writing tone",
+    "description": "Writing tone label"
+  },
+  "profile_toneNeutral": {
+    "message": "😐 Neutral",
+    "description": "Neutral option"
+  },
+  "profile_toneProfessional": {
+    "message": "👔 Professional",
+    "description": "Professional option"
+  },
+  "profile_toneDirect": {
+    "message": "💥 Direct",
+    "description": "Direct option"
+  },
+  "profile_tonePedagogical": {
+    "message": "📚 Pedagogical",
+    "description": "Pedagogical option"
+  },
+  "profile_toneSarcastic": {
+    "message": "😏 Lightly sarcastic",
+    "description": "Sarcastic option"
+  },
+  "profile_formality": {
+    "message": "Tone formality",
+    "description": "Formality label"
+  },
+  "profile_formalityVous": {
+    "message": "Formal tone",
+    "description": "Formal option"
+  },
+  "profile_formalityTu": {
+    "message": "Casual tone",
+    "description": "Casual option"
+  },
+  "profile_commentLanguage": {
+    "message": "Comment language",
+    "description": "Comment language label"
+  },
+  "profile_commentLanguageFr": {
+    "message": "🇫🇷 Français",
+    "description": "French option for comments"
+  },
+  "profile_commentLanguageEn": {
+    "message": "🇬🇧 English",
+    "description": "English option for comments"
+  },
+  "profile_emojiUsage": {
+    "message": "Emoji usage",
+    "description": "Emoji usage label"
+  },
+  "profile_emojiNever": {
+    "message": "🚫 Never",
+    "description": "Never emoji option"
+  },
+  "profile_emojiLight": {
+    "message": "✨ Light",
+    "description": "Light emoji option"
+  },
+  "profile_emojiNormal": {
+    "message": "🎉 Normal",
+    "description": "Normal emoji option"
+  },
+  "profile_wordsToAvoid": {
+    "message": "Words to avoid",
+    "description": "Words to avoid label"
+  },
+  "profile_wordsToAvoidPlaceholder": {
+    "message": "disruptive, revolutionary, synergies... (comma separated)",
+    "description": "Words to avoid placeholder"
+  },
+  "profile_wordsToAvoidHint": {
+    "message": "Comma separated",
+    "description": "Words to avoid hint"
+  },
+  "profile_favoriteExpressions": {
+    "message": "Favorite expressions",
+    "description": "Favorite expressions label"
+  },
+  "profile_favoriteExpressionsPlaceholder": {
+    "message": "concretely, in my experience... (comma separated)",
+    "description": "Favorite expressions placeholder"
+  },
+  "profile_favoriteExpressionsHint": {
+    "message": "Comma separated",
+    "description": "Favorite expressions hint"
+  },
+  "profile_saveButton": {
+    "message": "Save manually",
+    "description": "Save profile button"
+  },
+  "profile_saveButtonSaving": {
+    "message": "Saving...",
+    "description": "Saving profile state"
+  },
+  "profile_saveButtonSaved": {
+    "message": "✓ Profile saved!",
+    "description": "Profile saved state"
+  },
+  "profile_advancedSection": {
+    "message": "⚙️ Advanced Settings",
+    "description": "Advanced section title"
+  },
+  "profile_customPrompt": {
+    "message": "Custom Prompt",
+    "description": "Custom prompt label"
+  },
+  "profile_customPromptPlaceholder": {
+    "message": "Leave empty to use the default prompt. Use {{variable}} to inject profile values.",
+    "description": "Custom prompt placeholder"
+  },
+  "profile_customPromptHint": {
+    "message": "Available variables: {{post.content}}, {{post.author}}, {{profile.identity}}, {{profile.job}}, etc. The JSON response format must be respected.",
+    "description": "Custom prompt hint"
+  },
+  "profile_customPromptReset": {
+    "message": "Reset to default prompt",
+    "description": "Reset prompt button"
+  },
+  "profile_customPromptLoadDefault": {
+    "message": "Load default prompt",
+    "description": "Load default prompt button"
+  },
+  "profile_customPromptVariablesTitle": {
+    "message": "View available variables",
+    "description": "Available variables title"
+  },
+  "profile_customPromptVariables": {
+    "message": "{{post.content}}, {{post.author}}, {{post.authorTitle}}, {{profile.identity}}, {{profile.job}}, {{profile.expertise}}, {{profile.goal}}, {{profile.tone}}, {{profile.formality}}, {{profile.emojiUsage}}, {{profile.wordsToAvoid}}, {{profile.favoriteExpressions}}, {{profile.language}}",
+    "description": "List of available variables"
+  },
+  "popup_home": {
+    "message": "Home",
+    "description": "Home tab"
+  },
+  "popup_profile": {
+    "message": "My Style",
+    "description": "Profile tab"
+  },
+  "popup_api": {
+    "message": "API",
+    "description": "API tab"
+  },
+  "popup_data": {
+    "message": "Data",
+    "description": "Data tab"
+  },
+  "popup_welcome": {
+    "message": "Welcome to LinkedIn AI Commenter",
+    "description": "Welcome message"
+  },
+  "popup_welcomeDescription": {
+    "message": "Generate relevant and personalized LinkedIn comments with Mistral AI.",
+    "description": "Welcome description"
+  },
+  "popup_getStarted": {
+    "message": "Get Started",
+    "description": "Get started button"
+  },
+  "popup_configureApi": {
+    "message": "Configure your Mistral API key",
+    "description": "Configure API button"
+  },
+  "popup_configureProfile": {
+    "message": "Customize your comment style",
+    "description": "Configure profile button"
+  },
+  "popup_apiKey": {
+    "message": "Mistral API Key",
+    "description": "API key label"
+  },
+  "popup_apiKeyPlaceholder": {
+    "message": "Your API key...",
+    "description": "API key placeholder"
+  },
+  "popup_apiKeyHint": {
+    "message": "Get your key at console.mistral.ai",
+    "description": "API key hint"
+  },
+  "popup_model": {
+    "message": "AI Model",
+    "description": "AI model label"
+  },
+  "popup_modelHint": {
+    "message": "Choose the Mistral model to use",
+    "description": "Model hint"
+  },
+  "popup_saveApi": {
+    "message": "Save",
+    "description": "Save API button"
+  },
+  "popup_exportData": {
+    "message": "Export my data",
+    "description": "Export data button"
+  },
+  "popup_deleteData": {
+    "message": "Delete all my data",
+    "description": "Delete data button"
+  },
+  "popup_deleteConfirm": {
+    "message": "Are you sure you want to delete all your data?",
+    "description": "Delete data confirmation"
+  },
+  "popup_deleteSuccess": {
+    "message": "Data deleted successfully",
+    "description": "Delete success message"
+  },
+  "popup_exportSuccess": {
+    "message": "Data exported successfully",
+    "description": "Export success message"
+  },
+  "popup_modelSmallDescription": {
+    "message": "Balanced and fast model, recommended for most uses. Open source (free). Good quality/price ratio.",
+    "description": "Small model description"
+  },
+  "popup_modelMediumDescription": {
+    "message": "Superior quality model with better contextual understanding. Ideal for more nuanced comments. Premier (paid).",
+    "description": "Medium model description"
+  },
+  "popup_modelLargeDescription": {
+    "message": "Best available quality. State-of-the-art multimodal model for the most relevant and creative comments. Open source (free).",
+    "description": "Large model description"
+  },
+  "popup_dataDescription": {
+    "message": "All your data is stored locally in your browser. No data is sent to our servers.",
+    "description": "Data description"
+  },
+  "content_generateButton": {
+    "message": "Generate comments",
+    "description": "Generate button"
+  },
+  "content_suggestionsTitle": {
+    "message": "💬 Comment suggestions",
+    "description": "Suggestions title"
+  },
+  "content_loading": {
+    "message": "Generating...",
+    "description": "Loading message"
+  },
+  "content_error": {
+    "message": "Error",
+    "description": "Error message"
+  },
+  "content_errorExtensionReloaded": {
+    "message": "The extension has been reloaded. Please reload the LinkedIn page (F5) to continue.",
+    "description": "Extension reloaded error"
+  },
+  "content_errorApiKey": {
+    "message": "Invalid API key. Check your configuration in the extension settings.",
+    "description": "API key error"
+  },
+  "content_errorModel": {
+    "message": "Invalid AI model. Please select a valid model in the settings.",
+    "description": "Model error"
+  },
+  "content_errorGeneric": {
+    "message": "Error: $error$. Make sure the extension is properly configured.",
+    "description": "Generic error message",
+    "placeholders": {
+      "error": {
+        "content": "$1",
+        "example": "Network error"
+      }
+    }
+  },
+  "content_disclaimer": {
+    "message": "⚠️ Comment not automatically published",
+    "description": "Comment disclaimer"
+  },
+  "content_commentShort": {
+    "message": "⚡ Short",
+    "description": "Short comment type"
+  },
+  "content_commentEngaging": {
+    "message": "💬 Engaging",
+    "description": "Engaging comment type"
+  },
+  "content_commentExpert": {
+    "message": "🎯 Expert",
+    "description": "Expert comment type"
+  },
+  "content_copied": {
+    "message": "Copied!",
+    "description": "Copied message"
+  }
+}
