@@ -7,8 +7,7 @@
   "author": "edeveloppe",
   "homepage_url": "https://github.com/clementg91/linkedin-ai-commenter",
   "permissions": [
-    "storage",
-    "activeTab"
+    "storage"
   ],
   "host_permissions": [
     "https://www.linkedin.com/*",

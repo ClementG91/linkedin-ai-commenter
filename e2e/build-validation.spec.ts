@@ -223,13 +223,19 @@ test.describe('Storage and Configuration', () => {
 
     // Check required permissions
     expect(manifest.permissions).toContain('storage');
-    expect(manifest.permissions).toContain('activeTab');
+    // Note: activeTab was removed as it's not needed (we use content_scripts with specific matches)
+    expect(manifest.permissions).toHaveLength(1);
 
-    // Check host permissions for LinkedIn (various formats accepted)
+    // Check host permissions for LinkedIn and Mistral API (various formats accepted)
     const hasLinkedInHost = manifest.host_permissions.some((host: string) =>
       host.includes('linkedin.com')
     );
     expect(hasLinkedInHost).toBe(true);
+
+    const hasMistralHost = manifest.host_permissions.some((host: string) =>
+      host.includes('mistral.ai')
+    );
+    expect(hasMistralHost).toBe(true);
   });
 });
 
